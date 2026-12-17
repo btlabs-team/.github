@@ -14,8 +14,9 @@ first-party analytics, so no banner. No licence subscription for the core system
 
 The platform and our partners' projects are private, and they stay private.
 
-That is not modesty. It is the product. Code, content and data belong to the people who
-paid for them and run on their infrastructure — you buy the house, you don't rent it.
+That is not modesty. It is the product. Content and data belong to the people who paid
+for them, and they can export them at any time; for the code they get a right of use
+without ongoing licence fees.
 What isn't ours to publish, we don't publish.
 
 ## What we do publish: the measurement
